@@ -2085,6 +2085,7 @@
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m20 4-8.5 8.5M14.5 13.5 20 20M8.5 8.5 12 12"/></symbol>
     <symbol id="i-shopping" viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="i-perfume" viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="13" rx="3"/><path d="M9 8V5h6v3M10 2h4v3M9 14h6"/></symbol>
     <symbol id="i-hotel" viewBox="0 0 24 24"><path d="M4 21V4h16v17M8 8h2M14 8h2M8 12h2M14 12h2M10 21v-4h4v4"/></symbol>
     <symbol id="i-theater" viewBox="0 0 24 24"><path d="M3 6c2.4 1.2 5.2 1.2 7.6 0v5.1c0 3.1-1.7 5.4-3.8 5.4S3 14.2 3 11.1V6Z"/><path d="M13.4 5c1.8 1 4.2 1 6 0v4.7c0 2.8-1.3 4.8-3 4.8s-3-2-3-4.8V5Z"/><path d="M5.2 9.2h.01M8.5 9.2h.01M15.3 8.2h.01M17.6 8.2h.01"/><path d="M5.2 12.1c1 .8 2.2.8 3.2 0M15.2 11.1c.7-.6 1.8-.6 2.5 0"/></symbol>
     <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 22v-5M7 17h10l-5-12-5 12ZM12 5V2"/></symbol>
@@ -2304,7 +2305,7 @@
         typeLabel: "住宿",
         name: "voco Seoul Gangnam",
         shortName: "voco 江南",
-        subtitle: "预计 14:00 到酒店，先午餐再去理发",
+        subtitle: "预计 14:00 到酒店，寄存后按理发方向分流",
         date: "12/24",
         address: "서울 강남구 도산대로 144",
         lat: 37.5223,
@@ -2313,7 +2314,7 @@
         y: 594,
         duration: "约 45 分钟",
         description: "CZ317 预计 12:25 抵达金浦，取行李后直接去江南。正常路况下约 13:50–14:20 到酒店，先寄存行李或办理入住，再留出一顿不赶时间的午餐。",
-        tip: "午餐后去理发，16:00 开始；剪发结束后预留 35–45 分钟去汝矣岛。若房间未准备好，可先寄存行李。",
+        tip: "江南方案在酒店附近午餐后剪发；汝矣岛方案建议 14:25 前出发，到 The Hyundai 简餐后直接去 3F Avenue JUNO 或汝矣岛站旁 MEUA。16:00 时段仍需先预约成功。",
         links: [
           { label: "地图", url: "https://map.naver.com/p/search/voco%20Seoul%20Gangnam", icon: "i-pin" },
           { label: "酒店官网", url: "https://www.ihg.com/voco/hotels/us/en/seoul/selvo/hoteldetail", icon: "i-external" }
@@ -2326,15 +2327,15 @@
         time: "16:00",
         type: "cut",
         icon: "i-scissors",
-        typeLabel: "店待定",
-        name: "理发 · 5 选 1",
+        typeLabel: "7 选 1",
+        name: "理发 · 江南 / 汝矣岛候选",
         shortName: "理发 · 店待定",
-        subtitle: "16:00 · 地点从下方候选中确定",
+        subtitle: "16:00 预留 · 地点从下方候选中确定",
         date: "12/24",
-        address: "서울 강남구 일대 · 理发店待定",
+        address: "서울 강남·여의도 일대 · 理发店待定",
         duration: "约 45 分钟",
-        description: "12 月 24 日 16:00 先预留理发时段，具体店铺还没确定。中间留出午餐时间，再从下方五家候选里按位置、风格、价格和英文沟通方式确定。",
-        tip: "先确定最想去的店，再按对应网站预约。剪发控制在 1–1.5 小时，之后先去 The Hyundai 6 层服务台取号/排队，再去韩美屋晚餐。",
+        description: "12 月 24 日 16:00 预留理发。江南五家适合放下行李后就近午餐再剪；汝矣岛两家更适合直接去 The Hyundai，剪完无缝接 Byredo、6F 服务台和圣诞布置。",
+        tip: "先约到具体店再锁路线。Avenue JUNO 需用 WhatsApp、Instagram 或电话确认 16:00；MEUA 可通过 Naver、KakaoTalk、Instagram 或电话预约。剪发控制在 1–1.5 小时。",
         links: []
       },
       {
@@ -2866,9 +2867,8 @@
     const dayExtras = {
       1: [
         { time: "12:25", title: "CZ317 北京大兴 → 金浦", note: "09:30 起飞 · 12:25 抵达 · 入境后直接去酒店", tag: "航班" },
-        { time: "14:20", title: "午餐 · 餐厅待定", note: "酒店附近用餐 · 15:35 前结束，再出发去理发", tag: "用餐" },
-        { time: "17:30", title: "The Hyundai 6F 服务台", note: "外国游客持护照取号/排队 · 视叫号时间去韩美屋", tag: "排队" },
-        { time: "18:50", title: "韩美屋 → The Hyundai", note: "步行约 5–10 分钟 · 18:55 前进馆", tag: "转场" }
+        { time: "14:20", title: "午餐 · 餐厅待定", note: "江南方案酒店附近用餐 / 汝矣岛方案 14:25 前出发，到 The Hyundai 简餐", tag: "用餐" },
+        { time: "17:30", title: "The Hyundai 6F 服务台", note: "外国游客持护照取号/排队 · 视叫号时间去韩美屋", tag: "排队" }
       ],
       2: [
         { time: "16:25", title: "钟路简餐", note: "剧场附近快速晚餐 · 16:55 前结束，不再加购物点", tag: "用餐" },
@@ -2959,8 +2959,42 @@
 
     const hairOptions = [
       {
+        id: "hair-avenue-juno",
+        badge: "汝矣岛动线",
+        name: "Avenue JUNO · The Hyundai",
+        mapLabel: "Avenue JUNO",
+        intro: "就在 The Hyundai 3F；剪完同栋接 Byredo、6F 服务台和圣诞布置。",
+        address: "서울 영등포구 여의대로 108 · 더현대서울 3층",
+        lat: 37.5265107,
+        lng: 126.9285595,
+        detail: "位于 The Hyundai Seoul 3F 的私密型 Juno 沙龙，距 voco 约 30–40 分钟车程。剪发 45,000₩起，按设计师级别和头发长度加价；也做头皮护理。适合把 12/24 的剪发和汝矣岛行程合并成一条线。",
+        tip: "周一至周四营业约 10:30–20:00。需通过 WhatsApp、Instagram、电话或邮件确认 16:00，并问清设计师等级、总价、长度附加费和是否包含洗发吹整。",
+        links: [
+          { label: "官网与价格", url: "https://www.seoul-hairsalon.kr/" },
+          { label: "WhatsApp 预约", url: "https://api.whatsapp.com/send?phone=821030380410" },
+          { label: "地图", url: "https://map.naver.com/p/search/%EC%95%A0%EB%B8%8C%EB%89%B4%EC%A4%80%EC%98%A4%20%EB%8D%94%ED%98%84%EB%8C%80%EC%84%9C%EC%9A%B8%EC%A0%90" }
+        ]
+      },
+      {
+        id: "hair-meua",
+        badge: "营业到21点",
+        name: "Atelier MEUA · 汝矣岛",
+        mapLabel: "MEUA",
+        intro: "汝矣岛站步行 3 分，09:00–21:00 全年无休；有 2 名英文员工。",
+        address: "서울 영등포구 국제금융로6길 30 · 지하2층 9호",
+        lat: 37.5217254,
+        lng: 126.9266154,
+        detail: "离汝矣岛站约 200 米，适合作为 Avenue JUNO 满位时的备选。设计剪发 40,000₩起，提供 1:1 咨询和分阶段头皮护理；离 The Hyundai 还需要步行或短程打车。",
+        tip: "可通过 Naver、KakaoTalk、Instagram 或电话预约。先确认 16:00 的设计师档期、是否包含洗发吹整和长度附加费；若只能约到 17:00 后，当晚的 Byredo 与圣诞布置要看剩余时间取舍。",
+        links: [
+          { label: "官网与价格", url: "https://www.seoul-hairsalon.com/ko" },
+          { label: "KakaoTalk 预约", url: "https://pf.kakao.com/_cDGxnX" },
+          { label: "地图", url: "https://map.naver.com/p/entry/place/2009318385?lng=126.9266154&lat=37.5217254&placePath=%2Fhome&entry=plt&searchType=place" }
+        ]
+      },
+      {
         id: "hair-born",
-        badge: "首选",
+        badge: "近酒店",
         name: "B-orn Hair · 狎鸥亭",
         mapLabel: "B-orn",
         intro: "离酒店最近，工作室型沙龙；主选 16:00 时段，适合只做剪发和吹整。",
@@ -3655,9 +3689,31 @@
         ]
       },
       {
+        id: "byredo-hyundai",
+        day: 1,
+        time: "18:50",
+        type: "shop",
+        icon: "i-perfume",
+        typeLabel: "香水",
+        name: "Byredo · The Hyundai Seoul 1F",
+        shortName: "Byredo",
+        subtitle: "晚饭后闻香，再去看同楼的纽约圣诞布景",
+        date: "12/24",
+        address: "서울 영등포구 여의대로 108 · 더현대 서울 1층",
+        lat: 37.5258,
+        lng: 126.9281,
+        duration: "约 20–25 分钟",
+        description: "Byredo 位于 The Hyundai Seoul 1F。韩美屋晚餐后步行回来，先集中闻一轮香水、香氛蜡烛和身体护理，再上楼接 Christmas in New York City；动线不用再跨区。",
+        tip: "12/24 周四商场营业至 20:00，Byredo 也按商场时间结束。18:50 先到 1F，19:10 前结束最稳；热门香型库存现场确认，不把这里安排成行程最后一站。",
+        links: [
+          { label: "Byredo 门店查询", url: "https://stores.byredo.com/en/apac/kr/seoul", icon: "i-external" },
+          { label: "Naver 地图", url: "https://map.naver.com/p/search/%EB%B0%94%EC%9D%B4%EB%A0%88%EB%8F%84%20%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8", icon: "i-pin" }
+        ]
+      },
+      {
         id: "hyundai-seoul",
         day: 1,
-        time: "18:55",
+        time: "19:10",
         type: "event",
         icon: "i-christmas",
         image: "https://kdquriyjcgprmukhlqst.supabase.co/storage/v1/object/public/issue-diaries/219e445e-fd0c-4442-bcb6-f8495f43f210/3a203a7d-7a55-491c-8bef-a2b8a8252b83.jpg",
@@ -3669,7 +3725,7 @@
         address: "서울 영등포구 여의대로 108 · 더현대 서울",
         lat: 37.5258,
         lng: 126.9281,
-        duration: "约 1 小时",
+        duration: "约 45–50 分钟",
         description: "灵感来自 80 年代纽约约克维尔街区：红砖褐砂石联排小楼、复古报刊亭、霓虹灯牌和标志性黄色出租车一并复刻。圣诞老人与流浪猫的故事藏在每个角落，等待你在橱窗、报刊亭和霓虹灯牌之间发现。走在其中，像一步闯进一部美式圣诞电影，松弛又浪漫，随手一拍都有复古胶片感。",
         tip: "外国游客需持护照到 6 层服务台排队。建议 17:30 先取号/排队；若可留号，再去韩美屋吃饭后回来，必须现场等待则按叫号时间取舍。主布置和集章无需预约，但个别快闪店可能有独立排队。12/24 周四营业到 20:00。",
         links: [
@@ -3990,10 +4046,10 @@
                   ${entry.place.id === "hair-slot" ? `
                     <section class="hair-board" aria-label="理发备选">
                       <div class="hair-board-head">
-                        <strong>16:00 理发 · 5 选 1</strong>
-                        <span>横滑查看</span>
+                        <strong>16:00 理发 · ${hairOptions.length} 选 1</strong>
+                        <span>江南 / 汝矣岛</span>
                       </div>
-                      <p class="hair-board-note">都还没最终确定；先比较位置、风格和预约方式。</p>
+                      <p class="hair-board-note">江南方案在酒店附近午餐后剪；汝矣岛方案从 voco 直接去 The Hyundai，剪完同栋接 Byredo、取号和圣诞布置。都需先确认 16:00 档期。</p>
                       <div class="hair-option-list">${hairOptionsMarkup}</div>
                     </section>
                   ` : ""}
@@ -4137,7 +4193,7 @@
         </div>
         <footer class="trip-footer">
           <h2>这版的节奏</h2>
-          <p>24 日剪发后去汝矣岛吃韩美屋、看 The Hyundai 纽约圣诞；25 日留给完整钟路和 18:00《Let Me Fly》；26 日上午在圣水购物、下午去 Banobagi，晚餐后用室内 COEX 收尾。</p>
+          <p>24 日剪发后去汝矣岛吃韩美屋、逛 Byredo、看 The Hyundai 纽约圣诞；25 日留给完整钟路和 18:00《Let Me Fly》；26 日上午在圣水购物、下午去 Banobagi，晚餐后用室内 COEX 收尾。</p>
         </footer>
       `;
     }
