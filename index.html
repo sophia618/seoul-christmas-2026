@@ -1815,6 +1815,76 @@
       border-top: 1px solid rgba(23, 52, 43, .17);
     }
 
+    .olive-young-groups {
+      display: grid;
+      gap: 8px;
+    }
+
+    .olive-young-group {
+      border: 1px solid rgba(23, 52, 43, .13);
+      border-radius: 8px;
+      background: rgba(255,255,255,.58);
+      overflow: hidden;
+    }
+
+    .olive-young-group summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 12px;
+      cursor: pointer;
+      transition: background .18s ease;
+    }
+
+    .olive-young-group summary::-webkit-details-marker { display: none; }
+    .olive-young-group summary:hover { background: rgba(255,255,255,.82); }
+
+    .oy-group-heading {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .oy-group-heading strong {
+      color: var(--ink);
+      font-size: 12px;
+      line-height: 1.3;
+    }
+
+    .oy-group-heading small {
+      color: var(--orange);
+      font-size: 9px;
+      line-height: 1;
+      font-weight: 780;
+      white-space: nowrap;
+    }
+
+    .oy-group-action {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex: 0 0 auto;
+      color: var(--ink-soft);
+      font-size: 9px;
+      line-height: 1;
+    }
+
+    .oy-group-action svg {
+      width: 14px;
+      height: 14px;
+      transition: transform .18s ease;
+    }
+
+    .olive-young-group[open] .oy-group-action svg { transform: rotate(180deg); }
+
+    .olive-young-group .wilson-checklist {
+      margin: 0 10px 10px;
+      padding-top: 2px;
+    }
+
     .wilson-checklist {
       list-style: none;
       display: grid;
@@ -2185,6 +2255,7 @@
     <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
     <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
@@ -3639,7 +3710,8 @@
         name: "Torriden Dive-In 低分子精华",
         meta: "干冷天气友好 · 质地清爽",
         note: "先看小瓶装或套装，适合作为这趟最稳妥的补货项。",
-        category: "护肤"
+        category: "护肤",
+        image: "https://ai.esmplus.com/torriden/product/dive-in/serum_2025/10.png"
       },
       {
         id: "roundlab-toner",
@@ -3647,7 +3719,8 @@
         name: "Round Lab 1025 独岛爽肤水",
         meta: "温和补水 · 大瓶更划算",
         note: "适合湿敷或日常拍脸；先比较单瓶和企划装价格。",
-        category: "护肤"
+        category: "护肤",
+        image: "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0013/A00000013718042ko.jpg?l=ko"
       },
       {
         id: "mediheal-pads",
@@ -3655,7 +3728,8 @@
         name: "Mediheal 积雪草舒缓棉片",
         meta: "局部湿敷 · 旅行方便",
         note: "干冷风吹一天后很适合舒缓；注意容量和密封性。",
-        category: "护理"
+        category: "护理",
+        image: "https://sitem.ssgcdn.com/25/84/93/item/1000534938425_i1_1200.jpg"
       },
       {
         id: "torriden-pads",
@@ -3672,7 +3746,8 @@
         name: "Dr.G Red Blemish 舒缓面霜",
         meta: "敏感肌备选 · 冬季保湿",
         note: "现场先试质地，确认不会和手上现有护肤步骤重复。",
-        category: "护肤"
+        category: "护肤",
+        image: "https://item.elandrs.com/r/image/item/2024-09-30/0f88bbb9-402c-4ead-9eaa-1ed533ed8be2.jpg?w=1020&h=&q=100"
       },
       {
         id: "boj-sun",
@@ -3680,7 +3755,8 @@
         name: "Beauty of Joseon 大米防晒",
         meta: "SPF50+ PA++++ · 通勤体感",
         note: "热门款容易断货，看到单支或双支装可优先拿。",
-        category: "防晒"
+        category: "防晒",
+        image: "https://item.elandrs.com/r/image/item/2024-09-06/1de4530e-273b-48c4-b10b-d9e9662b1b78.jpg"
       },
       {
         id: "anua-mist",
@@ -3706,7 +3782,8 @@
         name: "Anua 鱼腥草洁面油",
         meta: "卸妆 · 乳化速度",
         note: "如果平时浓妆或高倍防晒，可作为晚间清洁补货。",
-        category: "清洁"
+        category: "清洁",
+        image: "https://sitem.ssgcdn.com/73/94/48/item/1000567489473_i1_1200.jpg"
       },
       {
         id: "beplain-mung-bean",
@@ -3732,7 +3809,8 @@
         name: "rom&nd 果汁唇釉",
         meta: "日常显色 · 先试热门色",
         note: "货架色号很多，先在手上试冷暖调，再决定是否买套装。",
-        category: "彩妆"
+        category: "彩妆",
+        image: "https://img.ssgdfs.com/upload/C00001/goos/org/245/250512000831245.jpg"
       },
       {
         id: "lilybyred-mascara",
@@ -3851,6 +3929,16 @@
         category: "零食",
         image: "assets/oliveyoung-tangerine.jpg"
       }
+    ];
+
+    const oliveYoungGroups = [
+      { id: "skin", label: "护肤 / 防晒", categories: ["护肤", "防晒", "喷雾"] },
+      { id: "clean", label: "棉片 / 清洁", categories: ["护理", "棉片", "清洁", "鼻部护理"] },
+      { id: "makeup", label: "彩妆 / 妆前", categories: ["彩妆", "妆前"] },
+      { id: "mask", label: "面膜 / 软膜", categories: ["面膜"] },
+      { id: "hair", label: "护发 / 头皮", categories: ["护发", "头皮", "发根"] },
+      { id: "scent", label: "香氛 / 身体", categories: ["香氛"] },
+      { id: "snack", label: "零食", categories: ["零食"] }
     ];
 
     const xmasSpots = [
@@ -4290,7 +4378,7 @@
         </li>
       `).join("");
 
-      const oliveYoungTargetsMarkup = oliveYoungTargets.map((target) => `
+      const renderOliveYoungTarget = (target) => `
         <li class="wilson-check-item ${target.image ? "oy-with-image" : ""}">
           <input class="wilson-check-input" id="olive-young-check-${target.id}" type="checkbox" aria-label="勾选${target.name}">
           ${target.image ? `
@@ -4305,7 +4393,28 @@
           </label>
           <span class="oy-check-tag">${target.category}</span>
         </li>
-      `).join("");
+      `;
+
+      const oliveYoungGroupsMarkup = oliveYoungGroups.map((group) => {
+        const items = oliveYoungTargets.filter((target) => group.categories.includes(target.category));
+        if (!items.length) return "";
+
+        return `
+          <details class="olive-young-group">
+            <summary>
+              <span class="oy-group-heading">
+                <strong>${group.label}</strong>
+                <small>${items.length} 件</small>
+              </span>
+              <span class="oy-group-action">
+                点击展开
+                <svg aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+              </span>
+            </summary>
+            <ul class="wilson-checklist">${items.map(renderOliveYoungTarget).join("")}</ul>
+          </details>
+        `;
+      }).join("");
 
       const wilsonStoresMarkup = wilsonStores.map((store) => `
         <article class="hair-option wilson-store-option">
@@ -4509,10 +4618,10 @@
         <section class="wilson-board" id="oliveYoungBoard" aria-labelledby="oliveYoungBoardTitle">
           <div class="restaurant-board-head">
             <h3 id="oliveYoungBoardTitle">Olive Young 采购清单</h3>
-            <span>K-beauty ${oliveYoungTargets.length} Picks</span>
+            <span>${oliveYoungGroups.length} 类 · ${oliveYoungTargets.length} 件</span>
           </div>
-          <p class="restaurant-board-note">12/27 09:00 狎鸥亭中央店开门即逛。先拿清单目标，再看 1+1、企划装和退税；09:55 前结账。标注“脱发症状缓解”的产品仍是功能性化妆品，不等于医学生发治疗。</p>
-          <ul class="wilson-checklist">${oliveYoungTargetsMarkup}</ul>
+          <p class="restaurant-board-note">12/27 09:00 狎鸥亭中央店开门即逛。按类别点开拿货，再看 1+1、企划装和退税；09:55 前结账。标注“脱发症状缓解”的产品仍是功能性化妆品，不等于医学生发治疗。</p>
+          <div class="olive-young-groups">${oliveYoungGroupsMarkup}</div>
           <div class="oy-store-card">
             <span>
               <strong>Olive Young 狎鸥亭中央店</strong>
