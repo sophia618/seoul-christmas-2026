@@ -2868,7 +2868,7 @@
       1: [
         { time: "12:25", title: "CZ317 北京大兴 → 金浦", note: "09:30 起飞 · 12:25 抵达 · 入境后直接去酒店", tag: "航班" },
         { time: "14:20", title: "午餐 · 餐厅待定", note: "江南方案酒店附近用餐 / 汝矣岛方案 14:25 前出发，到 The Hyundai 简餐", tag: "用餐" },
-        { time: "17:30", title: "The Hyundai 6F 服务台", note: "外国游客持护照取号/排队 · 视叫号时间去韩美屋", tag: "排队" }
+        { time: "17:35", title: "The Hyundai 6F 服务台", note: "Byredo 后持护照取号/排队 · 视叫号时间去韩美屋", tag: "排队" }
       ],
       2: [
         { time: "16:25", title: "钟路简餐", note: "剧场附近快速晚餐 · 16:55 前结束，不再加购物点", tag: "用餐" },
@@ -2963,6 +2963,7 @@
         badge: "汝矣岛动线",
         name: "Avenue JUNO · The Hyundai",
         mapLabel: "Avenue JUNO",
+        hours: "12/24 周四 10:30–20:00 · 12/25–26 10:30–20:30",
         intro: "就在 The Hyundai 3F；剪完同栋接 Byredo、6F 服务台和圣诞布置。",
         address: "서울 영등포구 여의대로 108 · 더현대서울 3층",
         lat: 37.5265107,
@@ -2980,6 +2981,7 @@
         badge: "营业到21点",
         name: "Atelier MEUA · 汝矣岛",
         mapLabel: "MEUA",
+        hours: "12/24–26 09:00–21:00 · 官网称全年无休",
         intro: "汝矣岛站步行 3 分，09:00–21:00 全年无休；有 2 名英文员工。",
         address: "서울 영등포구 국제금융로6길 30 · 지하2층 9호",
         lat: 37.5217254,
@@ -2997,6 +2999,7 @@
         badge: "近酒店",
         name: "B-orn Hair · 狎鸥亭",
         mapLabel: "B-orn",
+        hours: "12/24–26 09:30–19:00 · 周二固定休",
         intro: "离酒店最近，工作室型沙龙；主选 16:00 时段，适合只做剪发和吹整。",
         address: "서울 강남구 선릉로161길 8 · 3층",
         lat: 37.5276,
@@ -3013,6 +3016,7 @@
         badge: "连锁",
         name: "Juno Hair · 林荫道",
         mapLabel: "Juno 林荫道",
+        hours: "12/24–26 10:00–21:00 · 周日提前至 20:00",
         intro: "成熟连锁，价格和流程相对好理解；适合作为 B-orn 满位时的近距离备选。",
         address: "서울 강남구 도산대로 127 · 2층",
         lat: 37.5193,
@@ -3029,6 +3033,7 @@
         badge: "英文友好",
         name: "Parkjun Beautylab · 清潭",
         mapLabel: "Parkjun 清潭",
+        hours: "12/24–26 10:00–19:00 · 圣诞特别时段未公告",
         intro: "外国客沟通经验更成熟，剪发和头皮护理都可以做；预约时先确认设计师等级和总价。",
         address: "서울 강남구 삼성로 651 · 3층",
         lat: 37.5189,
@@ -3043,8 +3048,9 @@
       {
         id: "hair-chahong",
         badge: "自然精致",
-        name: "Chahong Room · 清潭",
-        mapLabel: "Chahong 清潭",
+        name: "Chahong Room · 三成（清潭）",
+        mapLabel: "Chahong 三成",
+        hours: "12/24–26 约 10:00–18:30 · 官网写至 19:00",
         intro: "韩系自然、低维护的轮廓剪裁，整体更精品化；热门设计师建议提前锁位。",
         address: "서울 강남구 영동대로 701 · W타워 2층",
         lat: 37.5193,
@@ -3061,6 +3067,7 @@
         badge: "艺人感",
         name: "Jenny House · 清潭",
         mapLabel: "Jenny House",
+        hours: "12/24–26 约 10:00–18:00 · 当前地图显示",
         intro: "妆发完成度高、造型精致，适合想要明显变化或拍照效果；价格和附加项目会更高。",
         address: "서울 강남구 선릉로146길 56",
         lat: 37.5248,
@@ -3095,7 +3102,7 @@
           lng: option.lng,
           duration: "约 1–1.5 小时",
           description: option.detail,
-          tip: option.tip,
+          tip: `${option.hours}。${option.tip}`,
           links: option.links
         });
       });
@@ -3691,20 +3698,20 @@
       {
         id: "byredo-hyundai",
         day: 1,
-        time: "18:50",
+        time: "17:10",
         type: "shop",
         icon: "i-perfume",
         typeLabel: "香水",
         name: "Byredo · The Hyundai Seoul 1F",
         shortName: "Byredo",
-        subtitle: "晚饭后闻香，再去看同楼的纽约圣诞布景",
+        subtitle: "剪发后先闻香，再取号、吃饭和看圣诞布景",
         date: "12/24",
         address: "서울 영등포구 여의대로 108 · 더현대 서울 1층",
         lat: 37.5258,
         lng: 126.9281,
         duration: "约 20–25 分钟",
-        description: "Byredo 位于 The Hyundai Seoul 1F。韩美屋晚餐后步行回来，先集中闻一轮香水、香氛蜡烛和身体护理，再上楼接 Christmas in New York City；动线不用再跨区。",
-        tip: "12/24 周四商场营业至 20:00，Byredo 也按商场时间结束。18:50 先到 1F，19:10 前结束最稳；热门香型库存现场确认，不把这里安排成行程最后一站。",
+        description: "Byredo 位于 The Hyundai Seoul 1F。选 Avenue JUNO 剪发时，17:10 先集中闻一轮香水、香氛蜡烛和身体护理，再去 6F 取号并接韩美屋晚餐；圣诞村 19:30 结束前仍有时间看布置。",
+        tip: "12/24 周四商场 10:30–20:00，Byredo 随百货营业，未见品牌单独圣诞休业公告。若当天改选江南沙龙，Byredo 可改到晚饭后 18:45 快速逛 15–20 分钟，但要牺牲部分圣诞村时间。",
         links: [
           { label: "Byredo 门店查询", url: "https://stores.byredo.com/en/apac/kr/seoul", icon: "i-external" },
           { label: "Naver 地图", url: "https://map.naver.com/p/search/%EB%B0%94%EC%9D%B4%EB%A0%88%EB%8F%84%20%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8", icon: "i-pin" }
@@ -3713,7 +3720,7 @@
       {
         id: "hyundai-seoul",
         day: 1,
-        time: "19:10",
+        time: "18:55",
         type: "event",
         icon: "i-christmas",
         image: "https://kdquriyjcgprmukhlqst.supabase.co/storage/v1/object/public/issue-diaries/219e445e-fd0c-4442-bcb6-f8495f43f210/3a203a7d-7a55-491c-8bef-a2b8a8252b83.jpg",
@@ -3725,9 +3732,9 @@
         address: "서울 영등포구 여의대로 108 · 더현대 서울",
         lat: 37.5258,
         lng: 126.9281,
-        duration: "约 45–50 分钟",
+        duration: "约 35–40 分钟",
         description: "灵感来自 80 年代纽约约克维尔街区：红砖褐砂石联排小楼、复古报刊亭、霓虹灯牌和标志性黄色出租车一并复刻。圣诞老人与流浪猫的故事藏在每个角落，等待你在橱窗、报刊亭和霓虹灯牌之间发现。走在其中，像一步闯进一部美式圣诞电影，松弛又浪漫，随手一拍都有复古胶片感。",
-        tip: "外国游客需持护照到 6 层服务台排队。建议 17:30 先取号/排队；若可留号，再去韩美屋吃饭后回来，必须现场等待则按叫号时间取舍。主布置和集章无需预约，但个别快闪店可能有独立排队。12/24 周四营业到 20:00。",
+        tip: "2026 圣诞村 12/24 正常开放，观览时间预计至 19:30，商场 20:00 关门。外国游客持护照到 6F 服务台取号；17:35 先排队，再视叫号去韩美屋。主布置与集章无需预约，个别快闪店可能有独立排队。",
         links: [
           { label: "官方圣诞活动", url: "https://thehyundaiseoul.ehyundai.com/issue-diary/219e445e-fd0c-4442-bcb6-f8495f43f210", icon: "i-external" },
           { label: "圣诞集章规则", url: "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102611514722", icon: "i-external" },
@@ -3873,6 +3880,7 @@
               <span class="hair-option-badge">${option.badge}</span>
               <strong class="hair-option-name">${option.name}</strong>
             </span>
+            <span class="musical-option-meta">${option.hours}</span>
             <span class="hair-option-intro">${option.intro}</span>
             <span class="hair-option-map-hint">
               <svg aria-hidden="true"><use href="#i-pin"></use></svg>在地图查看位置
