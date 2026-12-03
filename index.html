@@ -1538,6 +1538,48 @@
       padding: 0 1px 5px;
     }
 
+    .hair-primary-list { margin-bottom: 9px; }
+
+    .hair-backup-details {
+      border-top: 1px solid rgba(23, 52, 43, .13);
+      padding-top: 9px;
+    }
+
+    .hair-backup-details summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 10px;
+      border: 1px solid rgba(23, 52, 43, .15);
+      border-radius: 8px;
+      background: rgba(255,255,255,.58);
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .hair-backup-details summary::-webkit-details-marker { display: none; }
+    .hair-backup-details summary strong { font-size: 11px; line-height: 1.3; }
+    .hair-backup-details summary span {
+      color: var(--ink-soft);
+      font-size: 9px;
+      line-height: 1.3;
+      text-align: right;
+    }
+
+    .hair-backup-details[open] summary {
+      border-color: rgba(23, 52, 43, .26);
+      background: rgba(255,255,255,.9);
+    }
+
+    .hair-backup-details > p {
+      margin: 8px 0;
+      color: var(--ink-soft);
+      font-size: 10px;
+      line-height: 1.5;
+    }
+
     .hair-option {
       flex: 0 0 218px;
       padding: 10px;
@@ -2381,15 +2423,15 @@
         time: "16:00",
         type: "cut",
         icon: "i-scissors",
-        typeLabel: "7 选 1",
-        name: "理发 · 江南 / 汝矣岛候选",
+        typeLabel: "现代百货",
+        name: "理发 · 汝矣岛主选",
         shortName: "理发 · 店待定",
-        subtitle: "16:00 预留 · 地点从下方候选中确定",
+        subtitle: "16:00 预留 · 优先 Avenue JUNO / MEUA",
         date: "12/24",
         address: "서울 강남·여의도 일대 · 理发店待定",
         duration: "约 45 分钟",
-        description: "12 月 24 日 16:00 预留理发。选 Avenue JUNO 时，15:10 先逛同栋 Byredo，16:00 在 3F 剪发，17:00 左右直接去韩美屋；这样避开烤肉店 14:30–17:00 的午休。",
-        tip: "先约到具体店再锁路线。Avenue JUNO 需用 WhatsApp、Instagram 或电话确认 16:00；MEUA 可通过 Naver、KakaoTalk、Instagram 或电话预约。剪发控制在 1 小时左右，给 17:05 的晚餐留时间。",
+        description: "12 月 24 日以汝矣岛为主：15:10 先逛 The Hyundai 1F Byredo，16:00 优先约 3F Avenue JUNO；若满位，改约汝矣岛站旁 Atelier MEUA。江南 5 家只作为临时备选。",
+        tip: "先把 Avenue JUNO 的 16:00 锁下来；约不到再试 MEUA，不要优先考虑跨区去江南。剪发控制在 1 小时左右，给 17:05 的韩美屋晚餐留时间。",
         links: []
       },
       {
@@ -3066,6 +3108,7 @@
     const hairOptions = [
       {
         id: "hair-avenue-juno",
+        primary: true,
         badge: "汝矣岛动线",
         name: "Avenue JUNO · The Hyundai",
         mapLabel: "Avenue JUNO",
@@ -3084,6 +3127,7 @@
       },
       {
         id: "hair-meua",
+        primary: true,
         badge: "营业到21点",
         name: "Atelier MEUA · 汝矣岛",
         mapLabel: "MEUA",
@@ -4103,7 +4147,7 @@
     }
 
     function renderTimeline() {
-      const hairOptionsMarkup = hairOptions.map((option) => `
+      const renderHairOption = (option) => `
         <article class="hair-option">
           <button class="hair-option-map-button" type="button" data-place-id="${option.id}">
             <span class="hair-option-top">
@@ -4124,7 +4168,11 @@
             `).join("")}
           </div>
         </article>
-      `).join("");
+      `;
+      const primaryHairOptions = hairOptions.filter((option) => option.primary);
+      const backupHairOptions = hairOptions.filter((option) => !option.primary);
+      const primaryHairOptionsMarkup = primaryHairOptions.map(renderHairOption).join("");
+      const backupHairOptionsMarkup = backupHairOptions.map(renderHairOption).join("");
 
       const lunchOptionsMarkup = lunchOptions.map((option) => `
         <article class="hair-option">
@@ -4322,11 +4370,19 @@
                   ${entry.place.id === "hair-slot" ? `
                     <section class="hair-board" aria-label="理发备选">
                       <div class="hair-board-head">
-                        <strong>16:00 理发 · ${hairOptions.length} 选 1</strong>
-                        <span>江南 / 汝矣岛</span>
+                        <strong>16:00 理发 · ${primaryHairOptions.length} 主选 + ${backupHairOptions.length} 备选</strong>
+                        <span>现代百货优先</span>
                       </div>
                       <p class="hair-board-note">推荐动线：14:20 从 voco 打车去 The Hyundai，14:55 到 6F 用护照确认并扫 QR 取号；号码到手后 15:10 逛 Byredo、16:00 在 3F 剪发、17:05 去韩美屋。</p>
-                      <div class="hair-option-list">${hairOptionsMarkup}</div>
+                      <div class="hair-option-list hair-primary-list">${primaryHairOptionsMarkup}</div>
+                      <details class="hair-backup-details">
+                        <summary>
+                          <strong>江南备选 · ${backupHairOptions.length} 家</strong>
+                          <span>只有现代百货约不到时展开</span>
+                        </summary>
+                        <p>这些店需要再跨区移动，会压缩 Byredo 和晚饭前的缓冲；优先不要选。</p>
+                        <div class="hair-option-list">${backupHairOptionsMarkup}</div>
+                      </details>
                     </section>
                   ` : ""}
                   ${entry.place.id === "lunch-slot" ? `
