@@ -199,7 +199,7 @@
     .section-nav-list {
       width: min(100%, 760px);
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 8px;
     }
 
@@ -1128,6 +1128,54 @@
 
     .summary-note strong { color: var(--ink); }
 
+    .travel-notes-board {
+      margin: 22px 8px 8px;
+      padding: 20px 4px 0;
+      border-top: 1px solid rgba(23, 52, 43, .17);
+    }
+
+    .travel-notes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .travel-note {
+      padding: 13px;
+      border: 1px solid rgba(23, 52, 43, .13);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .58);
+    }
+
+    .travel-note.is-priority {
+      border-color: rgba(200, 82, 55, .28);
+      background: rgba(255, 245, 237, .82);
+    }
+
+    .travel-note-index {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--orange);
+      font-size: 9px;
+      line-height: 1;
+      font-weight: 840;
+      letter-spacing: .08em;
+    }
+
+    .travel-note strong {
+      display: block;
+      color: var(--ink);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .travel-note p {
+      margin: 6px 0 0;
+      color: var(--ink-soft);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
     .restaurant-board {
       margin: 22px 8px 8px;
       padding: 20px 4px 0;
@@ -1951,9 +1999,9 @@
       .section-nav-list { gap: 5px; }
       .section-nav-link {
         min-height: 34px;
-        padding: 6px 3px;
-        gap: 4px;
-        font-size: 10px;
+        padding: 6px 2px;
+        gap: 3px;
+        font-size: 9.5px;
       }
       .section-nav-link svg { width: 13px; height: 13px; }
       .section-target {
@@ -2058,6 +2106,8 @@
       .detail-head { padding-top: 25px; }
       .detail-title { font-size: 27px; }
       .detail-actions { position: sticky; bottom: 0; background: var(--panel); }
+
+      .travel-notes-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 420px) {
@@ -2155,6 +2205,10 @@
         <a class="section-nav-link" href="#restaurantBoard" data-section-target="restaurantBoard">
           <svg aria-hidden="true"><use href="#i-utensils"></use></svg>
           <span>餐厅</span>
+        </a>
+        <a class="section-nav-link" href="#travelNotes" data-section-target="travelNotes">
+          <svg aria-hidden="true"><use href="#i-info"></use></svg>
+          <span>提醒</span>
         </a>
       </div>
     </nav>
@@ -4194,6 +4248,45 @@
           </div>
           <p class="restaurant-board-note">水芹菜汤饭已排进 26 日圣水午餐；韩美屋已排进 24 日晚餐，汉江泡面继续保留为夜间候选。</p>
           <div class="restaurant-card-list">${restaurantCards}</div>
+        </section>
+        <section class="travel-notes-board section-target" id="travelNotes" aria-labelledby="travelNotesTitle">
+          <div class="restaurant-board-head">
+            <h3 id="travelNotesTitle">出行注意事项</h3>
+            <span>出发前检查</span>
+          </div>
+          <p class="restaurant-board-note">先把真正会影响行程的 6 件事过一遍；医美项目以医院当天医嘱为准。</p>
+          <div class="travel-notes-grid">
+            <article class="travel-note is-priority">
+              <span class="travel-note-index">01 · 电源</span>
+              <strong>转换插头别忘</strong>
+              <p>韩国 220V，常见圆孔双脚 C/F 插座。转换插头、多口充电器和充电线放随身包；充电宝只能随身带上飞机，不能托运。</p>
+            </article>
+            <article class="travel-note is-priority">
+              <span class="travel-note-index">02 · 医美防光</span>
+              <strong>防晒、墨镜和物理遮挡</strong>
+              <p>带防晒、墨镜、口罩和帽子。术后何时可以涂防晒和化妆以 Banobagi 医嘱为准，出门先靠物理遮挡；当天不与酸类、视黄醇叠加，忌口和护理也按医院清单执行。</p>
+            </article>
+            <article class="travel-note">
+              <span class="travel-note-index">03 · 证件</span>
+              <strong>护照与退税材料</strong>
+              <p>护照随身：酒店、The Hyundai 6F 和退税都会用。保留小票、退税单和商品包装，27 日去金浦前先统一整理。</p>
+            </article>
+            <article class="travel-note">
+              <span class="travel-note-index">04 · 保暖</span>
+              <strong>首尔冬夜与走路鞋</strong>
+              <p>12 月末首尔常在零度附近，汝矣岛和汉江边风更硬。带手套、围巾、暖宝宝、润唇膏和防滑好走的鞋，用方便进室内增减的分层穿法。</p>
+            </article>
+            <article class="travel-note">
+              <span class="travel-note-index">05 · 地图与支付</span>
+              <strong>交通卡、网络和韩文地址</strong>
+              <p>提前装 Naver Map 和 KakaoMap，保存酒店、剧场、沙龙的韩文地址；开通 eSIM 或漫游，准备 T-money 或可拍卡银行卡，夜间冷时优先打车。</p>
+            </article>
+            <article class="travel-note">
+              <span class="travel-note-index">06 · 预约与票券</span>
+              <strong>把预约和取票凭证收好</strong>
+              <p>理发 16:00、Banobagi 15:00 提前确认，并保存发型参考图；Let Me Fly 带预订人证件和 YES24 明细或短信现场取纸质票。购物前留出行李余量。</p>
+            </article>
+          </div>
         </section>
         <div class="summary-note" style="padding:16px 8px 0">
           <strong>12/27 · CZ318 金浦 → 北京大兴</strong><br>
