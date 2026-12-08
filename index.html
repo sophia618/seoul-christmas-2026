@@ -1580,6 +1580,71 @@
       line-height: 1.5;
     }
 
+    .lotte-shop-list {
+      display: grid;
+      gap: 7px;
+    }
+
+    .lotte-shop-item {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr) auto;
+      align-items: start;
+      gap: 9px;
+      padding: 10px;
+      border: 1px solid rgba(23, 52, 43, .12);
+      border-radius: 8px;
+      background: rgba(255,255,255,.62);
+    }
+
+    .lotte-shop-floor {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      color: var(--paper);
+      background: var(--ink);
+      font-size: 10px;
+      line-height: 1;
+      font-weight: 820;
+    }
+
+    .lotte-shop-copy { min-width: 0; }
+
+    .lotte-shop-badge {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--orange);
+      font-size: 8px;
+      line-height: 1.2;
+      font-weight: 820;
+      letter-spacing: .04em;
+    }
+
+    .lotte-shop-copy strong {
+      display: block;
+      font-size: 12px;
+      line-height: 1.3;
+    }
+
+    .lotte-shop-copy p {
+      margin: 4px 0 0;
+      color: var(--ink-soft);
+      font-size: 10px;
+      line-height: 1.5;
+    }
+
+    .lotte-shop-map {
+      align-self: center;
+      color: var(--ink-soft);
+      font-size: 9px;
+      font-weight: 760;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .lotte-shop-map:hover { text-decoration: underline; }
+
     .hair-option {
       flex: 0 0 218px;
       padding: 10px;
@@ -1800,6 +1865,61 @@
       line-height: 1;
       font-weight: 790;
       white-space: nowrap;
+    }
+
+    .shop-bag-target {
+      display: flex;
+      align-items: flex-start;
+      gap: 5px;
+      margin: 0 0 7px;
+      padding: 6px 7px;
+      border-left: 2px solid var(--orange);
+      color: var(--ink-soft);
+      background: rgba(255, 245, 237, .75);
+      font-size: 9px;
+      line-height: 1.45;
+    }
+
+    .shop-bag-target svg {
+      width: 12px;
+      height: 12px;
+      flex: 0 0 auto;
+      margin-top: 1px;
+    }
+
+    .outdoor-bag-callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin: 0 0 8px;
+      padding: 10px;
+      border: 1px solid rgba(200, 82, 55, .22);
+      border-radius: 8px;
+      background: rgba(255, 245, 237, .76);
+    }
+
+    .outdoor-bag-callout > svg {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 auto;
+      color: var(--orange);
+    }
+
+    .outdoor-bag-callout strong,
+    .outdoor-bag-callout small { display: block; }
+    .outdoor-bag-callout strong { font-size: 10px; line-height: 1.3; }
+    .outdoor-bag-callout small {
+      margin-top: 3px;
+      color: var(--ink-soft);
+      font-size: 9px;
+      line-height: 1.5;
+    }
+
+    .shop-phone-note {
+      margin: 0 0 8px;
+      color: var(--ink-soft);
+      font-size: 9px;
+      line-height: 1.5;
     }
 
     .shop-filter-empty {
@@ -2955,8 +3075,8 @@
         lat: 37.51255,
         lng: 127.10237,
         duration: "60–75 分钟",
-        description: "笔记里的“乐天”实际是蚕室乐天世界 Mall，不是乐天 Mart 超市。Tennis Metro 在 3F，集合 Wilson、Sergio Tacchini、Diadora、lululemon 等品牌，有球拍试打区；适合在明洞和 VITRO 之后补查价格与库存。",
-        tip: "12/26 周六官方营业 11:00–20:00。医美预计 16:00 前结束，16:05 出发、16:45 左右进场，可逛约 1 小时以上。先向店员出示银色 Clash、冰蓝线和黄色球包目标；若医美延后或脸部不适，直接舍弃这一站。",
+        description: "笔记里的“乐天”实际是蚕室乐天世界 Mall，不是乐天 Mart 超市。Tennis Metro 在 3F，Wilson 是店内专区，另有 Yonex、Nike、adidas、ASICS、On 和球拍试打区；Sergio Tacchini、Diadora 也在 3F，lululemon 单独在 1F。",
+        tip: "12/26 周六 Tennis Metro 11:00–20:00。建议先在 3F 连看 Tennis Metro → Sergio Tacchini → Diadora，再下 1F 看 lululemon，18:15 前收尾。先向店员出示银色 Clash、冰蓝线和黄色球包目标；若医美延后或脸部不适，直接舍弃。",
         links: [
           { label: "Tennis Metro 官网", url: "https://www.tennismetro.co.kr/main/html.php", icon: "i-external" },
           { label: "Naver 地图", url: "https://map.naver.com/p/search/%ED%85%8C%EB%8B%88%EC%8A%A4%EB%A9%94%ED%8A%B8%EB%A1%9C%20%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%EB%AA%B0%EC%A0%90", icon: "i-pin" },
@@ -3095,7 +3215,6 @@
         { time: "13:35", title: "前往 Banobagi", note: "从圣水出发 · 14:20 前到彦州站", tag: "转场" },
         { time: "16:05", title: "Banobagi → 蚕室", note: "按 16:00 前结束估算 · 打车约 20–30 分钟", tag: "转场" },
         { time: "18:15", title: "清淡晚餐 · 蚕室", note: "Tennis Metro 后快速吃饭 · 不饮酒、不辛辣、不吃过烫和难咀嚼食物", tag: "术后用餐" },
-        { time: "19:15", title: "乐天 Mall 缓冲", note: "按医美后状态休息或慢逛 · 不再安排远距离购物点", tag: "休息" },
         { time: "20:45", title: "蚕室 → COEX", note: "打车约 15 分钟 · 21:00 到星光图书馆", tag: "转场" }
       ],
       4: [
@@ -3478,6 +3597,7 @@
         meta: "钟路 224-1 · 2F",
         filters: ["all", "arcteryx", "osprey", "bags", "collection", "discount"],
         brands: ["始祖鸟", "Osprey", "K2", "Gregory"],
+        bagTargets: "始祖鸟 Mantis / Aerios · Osprey Daylite / Talon · Gregory Nano",
         intro: "大型集合店，品牌跨度最广。先快速扫始祖鸟、Osprey、K2 和露营线，再决定后面重点去哪家。",
         links: [
           { label: "Naver 地图", url: "https://map.naver.com/p/search/%EC%97%90%EC%9D%B4%EC%8A%A4%EC%95%84%EC%9B%83%EB%8F%84%EC%96%B4%20%EC%A2%85%EB%A1%9C" }
@@ -3490,6 +3610,7 @@
         meta: "钟路40가길 46 · 3F",
         filters: ["all", "arcteryx", "osprey", "bags", "collection"],
         brands: ["始祖鸟", "Osprey", "Gregory", "Mystery Ranch"],
+        bagTargets: "始祖鸟 Aerios / Granville · Osprey Talon / Tempest · Mystery Ranch Gallagator",
         intro: "背包、配件和轻量化装备更集中。适合带着型号清单来比较背负、容量和实际到手价。",
         links: [
           { label: "Naver 地图", url: "https://map.naver.com/p/search/%EB%A7%88%EC%9D%B4%EA%B8%B0%EC%96%B4%20%EC%A2%85%EB%A1%9C%EC%A7%81%EC%98%81%EC%A0%90" }
@@ -3502,6 +3623,7 @@
         meta: "钟路34길 13 · 1F",
         filters: ["all", "arcteryx", "bags", "collection", "discount"],
         brands: ["始祖鸟", "K2", "Petzl"],
+        bagTargets: "始祖鸟 Index / Granville · K2 轻量包袋",
         intro: "价格比较型集合店。能看到始祖鸟、K2 和部分技术装备；不玩攀岩就重点看服装、背包与配件。",
         links: [
           { label: "Naver 地图", url: "https://map.naver.com/p/search/5%EA%B0%80%EA%B8%B0%EC%96%B4%20%EC%A2%85%EB%A1%9C" }
@@ -3514,6 +3636,7 @@
         meta: "동호로38길 24 · 1F",
         filters: ["all", "osprey", "bags"],
         brands: ["Osprey"],
+        bagTargets: "Osprey Daylite / Hikelite / Talon",
         intro: "只把 Osprey 作为主角的补逛点。适合确认圣水没看到的颜色、配件和最终购买型号。",
         links: [
           { label: "Naver 地图", url: "https://map.naver.com/p/search/%ED%8A%B8%EB%A0%88%EC%9D%BC%ED%97%A4%EB%93%9C%20%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%A0%90" },
@@ -3695,11 +3818,42 @@
         name: "Tennis Metro · 乐天世界 Mall",
         meta: "올림픽로 300 · 3F",
         status: "多品牌 / 试拍区",
-        intro: "医美后顺路去蚕室，集中确认 Wilson、Sergio Tacchini、Diadora 和 lululemon，比较前面两站没看到的价格与库存。",
+        intro: "医美后顺路去蚕室，先在 3F Tennis Metro 集中看 Wilson、Yonex 和多品牌装备，再同层看 Sergio Tacchini、Diadora，最后下 1F 看 lululemon。",
         links: [
           { label: "Naver 地图", url: "https://map.naver.com/p/search/%ED%85%8C%EB%8B%88%EC%8A%A4%EB%A9%94%ED%8A%B8%EB%A1%9C%20%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%EB%AA%B0%EC%A0%90" },
           { label: "官网", url: "https://www.tennismetro.co.kr/main/html.php" }
         ]
+      }
+    ];
+
+    const lotteMallShops = [
+      {
+        floor: "3F",
+        badge: "主店 · 含 Wilson",
+        name: "Tennis Metro",
+        note: "先集中看 Wilson 银色拍、冰蓝线、黄色球包和试拍区；Yonex、Nike、adidas、ASICS、On 也在这里。",
+        url: "https://map.naver.com/p/search/%ED%85%8C%EB%8B%88%EC%8A%A4%EB%A9%94%ED%8A%B8%EB%A1%9C%20%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%EB%AA%B0%EC%A0%90"
+      },
+      {
+        floor: "3F",
+        badge: "复古网球",
+        name: "Sergio Tacchini",
+        note: "同层顺路看复古网球线、针织和配色，适合找 Wilson 之外更有造型感的单品。",
+        url: "https://map.naver.com/p/search/%EC%84%B8%EB%A5%B4%EC%A7%80%EC%98%A4%ED%83%80%ED%82%A4%EB%8B%88%20%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%EB%AA%B0%EC%A0%90"
+      },
+      {
+        floor: "3F",
+        badge: "鞋服",
+        name: "Diadora",
+        note: "同层继续看网球鞋、运动服和意大利配色；有合适尺码再比较与 Tennis Metro 的价格。",
+        url: "https://map.naver.com/p/search/%EB%94%94%EC%95%84%EB%8F%84%EB%9D%BC%20%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%EB%AA%B0%EC%A0%90"
+      },
+      {
+        floor: "1F",
+        badge: "最后下楼",
+        name: "lululemon",
+        note: "放在最后，只看网球/训练线。3F 逛完下到 1F，之后直接去吃饭，避免再折返楼上。",
+        url: "https://map.naver.com/p/search/%EB%A3%B0%EB%A3%A8%EB%A0%88%EB%AA%AC%20%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%EB%AA%B0"
       }
     ];
 
@@ -4309,6 +4463,10 @@
             <span class="shop-brand-row">
               ${option.brands.map((brand) => `<span class="shop-brand-pill">${brand}</span>`).join("")}
             </span>
+            <span class="shop-bag-target">
+              <svg aria-hidden="true"><use href="#i-backpack"></use></svg>
+              <span>${option.bagTargets}</span>
+            </span>
             <span class="hair-option-intro">${option.intro}</span>
             <span class="hair-option-map-hint">
               <svg aria-hidden="true"><use href="#i-pin"></use></svg>钟路 · 在地图查看店铺
@@ -4441,6 +4599,18 @@
         </article>
       `).join("");
 
+      const lotteMallShopsMarkup = lotteMallShops.map((shop) => `
+        <article class="lotte-shop-item">
+          <span class="lotte-shop-floor">${shop.floor}</span>
+          <span class="lotte-shop-copy">
+            <span class="lotte-shop-badge">${shop.badge}</span>
+            <strong>${shop.name}</strong>
+            <p>${shop.note}</p>
+          </span>
+          <a class="lotte-shop-map" href="${shop.url}" target="_blank" rel="noopener noreferrer">地图</a>
+        </article>
+      `).join("");
+
       const groups = [1, 2, 3, 4].map((day) => {
         const dayPlaces = places.filter((place) => place.day === day && !place.mapOnly);
         const extras = dayExtras[day] || [];
@@ -4509,9 +4679,17 @@
                     <section class="hair-board outdoor-board" aria-label="钟路户外店筛选">
                       <div class="hair-board-head">
                         <strong>钟路户外店 · 4 家</strong>
-                        <span>先筛选再横滑</span>
+                        <span>包袋优先</span>
                       </div>
-                      <p class="hair-board-note">按真实需求缩短清单：看始祖鸟、找 Osprey、比背包，还是优先折扣。选两家逛通常就够。</p>
+                      <p class="hair-board-note">这趟重点只看户外包：始祖鸟与 Osprey 为主，Gregory、Mystery Ranch 和 K2 作为备选。选两家集中试背就够。</p>
+                      <div class="outdoor-bag-callout">
+                        <svg aria-hidden="true"><use href="#i-backpack"></use></svg>
+                        <span>
+                          <strong>包袋目标</strong>
+                          <small>始祖鸟 Mantis / Aerios / Granville · Osprey Daylite / Talon / Tempest · Gregory Nano · Mystery Ranch Gallagator</small>
+                        </span>
+                      </div>
+                      <p class="shop-phone-note">线下购买不需要韩国手机号，带护照办退税即可；只有线上留货、商场会员或预约系统可能要求韩国账号。</p>
                       <div class="shop-filter-bar" aria-label="筛选户外店">
                         ${outdoorFiltersMarkup}
                       </div>
@@ -4531,6 +4709,16 @@
                       </div>
                       <div class="hair-option-list" id="skiOptionList">${skiOptionsMarkup}</div>
                       <p class="shop-filter-empty" id="skiFilterEmpty" hidden>这个筛选下暂时没有店铺。</p>
+                    </section>
+                  ` : ""}
+                  ${entry.place.id === "tennis-metro-lotte" ? `
+                    <section class="hair-board lotte-shopping-board" aria-label="乐天世界 Mall 逛店清单">
+                      <div class="hair-board-head">
+                        <strong>乐天 Mall 要逛的 4 个点</strong>
+                        <span>3F → 1F</span>
+                      </div>
+                      <p class="hair-board-note">Wilson 在 Tennis Metro 店内，不是独立门店。先在 3F 连看 Tennis Metro、Sergio Tacchini、Diadora，最后下 1F 看 lululemon，再去吃饭。</p>
+                      <div class="lotte-shop-list">${lotteMallShopsMarkup}</div>
                     </section>
                   ` : ""}
                 </li>
